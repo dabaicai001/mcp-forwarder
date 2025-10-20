@@ -1,0 +1,21 @@
+# MCP Forwarder Configuration
+server:
+  port: 8080
+  host: "0.0.0.0"
+
+database:
+  path: "./data/mcp_forwarder.db"
+  max_open_conns: 10
+  max_idle_conns: 5
+
+logging:
+  level: "info"
+  format: "json"
+
+client:
+  timeout: 30
+  max_retries: 3
+
+forwarder:
+  timeout: 30
+  max_redirects: 5
